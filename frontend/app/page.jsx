@@ -1,6 +1,7 @@
 "use client";
 import {useEffect,useRef,useState} from "react";
 import {Plus,MessageSquare,Trash2,Send,Paperclip,Mic,Copy,Volume2,GraduationCap,ChevronDown,Menu as MenuIcon,X,Sparkles} from "lucide-react";
+console.log("EDUMATE PAGE LOADED");
 const API=(process.env.NEXT_PUBLIC_API_URL||"http://localhost:8000").replace(/\/$/,"");
 const MODELS=[["Gemini 3.5 Flash-Lite (Recommended)","gemini-3.5-flash-lite"],["Gemini 3.8 Flash","gemini-3.8-flash"],["Gemini 4 Hydrogen","gemini-4-hydrogen"],["Gemini 3.6 Flash","gemini-3.6-flash"]];
 const CLASSES=["Class 6","Class 7","Class 8","Class 9","Class 10","Class 11","Class 12","Ungraded","Pre-graduated"];
